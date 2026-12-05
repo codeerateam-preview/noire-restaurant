@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>NOIRÉ — Fine Dining Restaurant</title>
+<meta name="description" content="NOIRÉ is a fine dining restaurant in Cairo. A seasonal tasting menu, plated with restraint and served in candlelight. Reserve a table for dinner.">
+<meta name="theme-color" content="#0d0c0a">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="NOIRÉ — Fine Dining Restaurant">
+<meta property="og:description" content="A seasonal tasting menu, plated with restraint and served in candlelight.">
+<meta property="og:image" content="assets/img/hero.webp">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/brand/monogram.svg">
+
+<link rel="preload" href="assets/fonts/cormorant-garamond-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jost-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/hero.webp" as="image" fetchpriority="high">
+<script src="assets/js/boot.js"></script>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script src="assets/js/main.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "NOIRÉ",
+  "servesCuisine": "Contemporary fine dining",
+  "priceRange": "EGP 900–2000",
+  "telephone": "+20 2 2735 0000",
+  "email": "reservations@noire.eg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "24 Nile Corniche, Garden City",
+    "addressLocality": "Cairo",
+    "postalCode": "11599",
+    "addressCountry": "EG"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "18:00",
+    "closes": "23:30"
+  }]
+}
+</script>
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="progress" aria-hidden="true"><span class="progress__bar"></span></div>
+<div class="curtain" aria-hidden="true"></div>
+
+<header class="header" id="header">
+  <div class="wrap header__inner">
+    <a class="brand" href="#top" aria-label="NOIRÉ — home">
+      <img class="brand__mark" src="assets/brand/monogram.svg" alt="" width="40" height="40">
+      <span class="brand__word">NOIRÉ</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#signature">Signature</a></li>
+        <li><a class="nav__link" href="#menu">Menu</a></li>
+        <li><a class="nav__link" href="#gallery">Gallery</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn--line header__cta" href="#reserve">Book a Table</a>
+
+    <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Open menu">
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <nav class="drawer__nav" aria-label="Mobile">
+    <a href="#about">About</a>
+    <a href="#signature">Signature</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+    <a class="btn btn--solid drawer__cta" href="#reserve">Book a Table</a>
+  </nav>
+  <p class="drawer__foot">24 Nile Corniche, Garden City, Cairo<br>+20 2 2735 0000</p>
+</div>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero__media">
+      <img src="assets/img/hero.webp" alt="Candlelit tables in the NOIRÉ dining room" fetchpriority="high" decoding="async">
+    </div>
+    <div class="hero__veil" aria-hidden="true"></div>
+
+    <div class="wrap hero__inner">
+      <img class="hero__monogram" src="assets/brand/monogram.svg" alt="" width="72" height="72">
+      <p class="eyebrow eyebrow--gold">Fine Dining &middot; Cairo</p>
+      <h1 class="hero__title">An evening <em>in gold</em><br>and shadow.</h1>
+      <p class="hero__sub">A seasonal tasting menu, plated with restraint and served in candlelight. Nine courses, three hours, one room kept deliberately quiet.</p>
+      <div class="hero__actions">
+        <a class="btn btn--solid" href="#reserve">Book a Table</a>
+        <a class="btn btn--ghost" href="#menu">Explore Menu</a>
+      </div>
+    </div>
+
+    <a class="hero__cue" href="#about">
+      <span class="hero__cue-line" aria-hidden="true"></span>
+      <span>Scroll</span>
+    </a>
+  </section>
+
+  <!-- BAND -->
+  <div class="band">
+    <div class="wrap band__inner">
+      <span>Seasonal tasting menus</span>
+      <i class="band__dot" aria-hidden="true"></i>
+      <span>Sommelier pairings</span>
+      <i class="band__dot" aria-hidden="true"></i>
+      <span>Private dining</span>
+      <i class="band__dot" aria-hidden="true"></i>
+      <span>Terrace evenings</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="wrap about__grid">
+      <div class="about__copy">
+        <p class="eyebrow"><span class="eyebrow__num">01</span> About</p>
+        <h2 class="title">A room built for <em>slow</em> evenings.</h2>
+        <p class="lede">NOIRÉ began with a single table: four seats in a quiet room, one chef, and a menu written each morning after the market.</p>
+        <p>Word travelled the way it does in this city &mdash; slowly, then all at once. Today the room seats sixty, the cellar runs deeper, and the philosophy has not moved an inch. We cook what the season gives us, plate it with restraint, and let the light do the rest.</p>
+        <p>There is no music loud enough to raise a voice over, no dish that needs explaining twice. Only charcoal walls, a low golden line of light, and a kitchen working quietly toward the last course.</p>
+
+        <dl class="about__notes">
+          <div class="note">
+            <dt>Seasonal</dt>
+            <dd>The menu changes with the market, not the calendar.</dd>
+          </div>
+          <div class="note">
+            <dt>Precise</dt>
+            <dd>Twelve cooks, one pass, every plate checked before it leaves.</dd>
+          </div>
+          <div class="note">
+            <dt>Unhurried</dt>
+            <dd>One sitting a night. Your table is yours until you leave.</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="about__media">
+        <figure class="about__tall">
+          <img src="assets/img/about-plating.webp" alt="A chef finishing a plate with tweezers in the NOIRÉ kitchen" loading="lazy" decoding="async">
+        </figure>
+        <figure class="about__small">
+          <img src="assets/img/about-room.webp" alt="Guests at a candlelit table in the dining room" loading="lazy" decoding="async">
+        </figure>
+        <span class="about__frame" aria-hidden="true"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNATURE -->
+  <section class="section section--dark signature" id="signature">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow"><span class="eyebrow__num">02</span> Signature Dishes</p>
+        <h2 class="title">Six plates that <em>define</em> the house.</h2>
+        <p class="section__intro">A short list, rewritten as the season turns. These are the dishes guests ask for by name.</p>
+      </header>
+
+      <div class="dishes">
+        <article class="dish">
+          <div class="dish__media">
+            <img src="assets/img/dish-scallops.webp" alt="Seared scallops with citrus beurre blanc and micro herbs" loading="lazy" decoding="async">
+          </div>
+          <div class="dish__body">
+            <div class="dish__row">
+              <h3 class="dish__name">Seared Scallops</h3>
+              <span class="dish__price">520</span>
+            </div>
+            <p class="dish__desc">Hand-dived scallops, citrus beurre blanc, micro herbs, a scatter of gold-flecked sauce.</p>
+            <span class="dish__tag">To begin</span>
+          </div>
+        </article>
+
+        <article class="dish">
+          <div class="dish__media">
+            <img src="assets/img/dish-beef.webp" alt="Sliced wagyu fillet with dark jus and charred leek" loading="lazy" decoding="async">
+          </div>
+          <div class="dish__body">
+            <div class="dish__row">
+              <h3 class="dish__name">Wagyu Fillet</h3>
+              <span class="dish__price">1,450</span>
+            </div>
+            <p class="dish__desc">Charcoal-seared wagyu, bone marrow crumb, charred baby leek, a dark jus reduced for a day.</p>
+            <span class="dish__tag">The main</span>
+          </div>
+        </article>
+
+        <article class="dish">
+          <div class="dish__media">
+            <img src="assets/img/dish-lobster.webp" alt="Butter-poached lobster on saffron risotto with caviar" loading="lazy" decoding="async">
+          </div>
+          <div class="dish__body">
+            <div class="dish__row">
+              <h3 class="dish__name">Butter-Poached Lobster</h3>
+              <span class="dish__price">1,280</span>
+            </div>
+            <p class="dish__desc">Lobster tail, saffron risotto, a spoon of Oscietra caviar, lemon zest.</p>
+            <span class="dish__tag">The main</span>
+          </div>
+        </article>
+
+        <article class="dish">
+          <div class="dish__media">
+            <img src="assets/img/dish-duck.webp" alt="Sliced duck breast with cherry and beetroot gastrique" loading="lazy" decoding="async">
+          </div>
+          <div class="dish__body">
+            <div class="dish__row">
+              <h3 class="dish__name">Aged Duck Breast</h3>
+              <span class="dish__price">980</span>
+            </div>
+            <p class="dish__desc">Crisp skin, pink centre, cherry and beetroot gastrique, baby beetroot, micro greens.</p>
+            <span class="dish__tag">The main</span>
+          </div>
+        </article>
+
+        <article class="dish">
+          <div class="dish__media">
+            <img src="assets/img/dish-seabass.webp" alt="Pan-roasted sea bass with fennel purée and citrus" loading="lazy" decoding="async">
+          </div>
+          <div class="dish__body">
+            <div class="dish__row">
+              <h3 class="dish__name">Pan-Roasted Sea Bass</h3>
+              <span class="dish__price">890</span>
+            </div>
+            <p class="dish__desc">Crisp skin, fennel purée, citrus segments, champagne foam, dill.</p>
+            <span class="dish__tag">From the sea</span>
+          </div>
+        </article>
+
+        <article class="dish">
+          <div class="dish__media">
+            <img src="assets/img/dish-chocolate.webp" alt="Chocolate sphere dessert with gold leaf" loading="lazy" decoding="async">
+          </div>
+          <div class="dish__body">
+            <div class="dish__row">
+              <h3 class="dish__name">Chocolate Sphere</h3>
+              <span class="dish__price">460</span>
+            </div>
+            <p class="dish__desc">Dark chocolate sphere, gold leaf, smoked cocoa, warm caramel poured at the table.</p>
+            <span class="dish__tag">To finish</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FULL MENU -->
+  <section class="section menu" id="menu">
+    <div class="wrap">
+      <header class="section__head section__head--split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__num">03</span> The Menu</p>
+          <h2 class="title">Tonight, <em>course</em> by course.</h2>
+        </div>
+        <p class="section__intro">Prices in Egyptian pounds, service included. The kitchen keeps a handful of dishes off the card each night &mdash; ask your host.</p>
+      </header>
+
+      <div class="menu__grid">
+        <figure class="menu__media">
+          <img src="assets/img/gallery-tartare.webp" alt="Beef tartare with quail yolk on a slate plate" loading="lazy" decoding="async">
+          <figcaption>The kitchen at service</figcaption>
+        </figure>
+
+        <div class="menu__panel">
+          <div class="tabs" role="tablist" aria-label="Menu courses">
+            <button class="tab is-active" role="tab" id="tab-appetizers" aria-selected="true" aria-controls="panel-appetizers" type="button">Appetizers</button>
+            <button class="tab" role="tab" id="tab-mains" aria-selected="false" aria-controls="panel-mains" tabindex="-1" type="button">Main Courses</button>
+            <button class="tab" role="tab" id="tab-desserts" aria-selected="false" aria-controls="panel-desserts" tabindex="-1" type="button">Desserts</button>
+            <button class="tab" role="tab" id="tab-drinks" aria-selected="false" aria-controls="panel-drinks" tabindex="-1" type="button">Drinks</button>
+          </div>
+
+          <div class="panel is-active" role="tabpanel" id="panel-appetizers" aria-labelledby="tab-appetizers" tabindex="0">
+            <ul class="menu__list">
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Burrata &amp; Heirloom Tomato</h3>
+                  <p class="item__desc">Creamy burrata, basil oil, aged balsamic pearls, edible flowers</p>
+                </div>
+                <span class="item__price">420</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Hand-Cut Beef Tartare</h3>
+                  <p class="item__desc">Quail yolk, capers, chives, sourdough croutons</p>
+                </div>
+                <span class="item__price">480</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Seared Scallops</h3>
+                  <p class="item__desc">Citrus beurre blanc, micro herbs, gold-flecked sauce</p>
+                </div>
+                <span class="item__price">520</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Foie Gras Torchon</h3>
+                  <p class="item__desc">Fig compote, toasted brioche, Sauternes jelly</p>
+                </div>
+                <span class="item__price">640</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Roasted Beetroot</h3>
+                  <p class="item__desc">Whipped goat cheese, pistachio, orange, dill</p>
+                </div>
+                <span class="item__price">340</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-mains" aria-labelledby="tab-mains" tabindex="0" hidden>
+            <ul class="menu__list">
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Wagyu Fillet</h3>
+                  <p class="item__desc">Bone marrow crumb, charred leek, dark jus</p>
+                </div>
+                <span class="item__price">1,450</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Butter-Poached Lobster</h3>
+                  <p class="item__desc">Saffron risotto, Oscietra caviar, lemon zest</p>
+                </div>
+                <span class="item__price">1,280</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Aged Duck Breast</h3>
+                  <p class="item__desc">Cherry and beetroot gastrique, baby beetroot</p>
+                </div>
+                <span class="item__price">980</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Pan-Roasted Sea Bass</h3>
+                  <p class="item__desc">Fennel purée, citrus, champagne foam, dill</p>
+                </div>
+                <span class="item__price">890</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Lamb Rack</h3>
+                  <p class="item__desc">Rosemary jus, smoked aubergine, pine nuts</p>
+                </div>
+                <span class="item__price">1,180</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Saffron Risotto</h3>
+                  <p class="item__desc">Aged parmesan, saffron threads, lemon oil <span class="item__veg">vegetarian</span></p>
+                </div>
+                <span class="item__price">640</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-desserts" aria-labelledby="tab-desserts" tabindex="0" hidden>
+            <ul class="menu__list">
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Chocolate Sphere</h3>
+                  <p class="item__desc">Gold leaf, smoked cocoa, warm caramel</p>
+                </div>
+                <span class="item__price">460</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Vanilla Crème Brûlée</h3>
+                  <p class="item__desc">Madagascan vanilla, burnt sugar, almond tuile</p>
+                </div>
+                <span class="item__price">380</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Pistachio Tartlet</h3>
+                  <p class="item__desc">Pistachio cream, raspberry, gold leaf</p>
+                </div>
+                <span class="item__price">400</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Petit Fours</h3>
+                  <p class="item__desc">A board of five, served with single-origin coffee</p>
+                </div>
+                <span class="item__price">320</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="panel" role="tabpanel" id="panel-drinks" aria-labelledby="tab-drinks" tabindex="0" hidden>
+            <ul class="menu__list">
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Smoked Old Fashioned</h3>
+                  <p class="item__desc">Bourbon, orange peel, oak smoke</p>
+                </div>
+                <span class="item__price">380</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">NOIRÉ Negroni</h3>
+                  <p class="item__desc">Gin, bitter orange, sweet vermouth, cacao</p>
+                </div>
+                <span class="item__price">340</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Sommelier's Red</h3>
+                  <p class="item__desc">A rotating glass from the cellar, chosen for your course</p>
+                </div>
+                <span class="item__price">420</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Champagne, by the glass</h3>
+                  <p class="item__desc">Brut, served cold, poured at the table</p>
+                </div>
+                <span class="item__price">650</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Mint &amp; Basil Cooler</h3>
+                  <p class="item__desc">Alcohol free, lime, soda, fresh herbs</p>
+                </div>
+                <span class="item__price">220</span>
+              </li>
+              <li class="item">
+                <div class="item__text">
+                  <h3 class="item__name">Single-Origin Coffee</h3>
+                  <p class="item__desc">Ethiopian beans, roasted weekly, served black</p>
+                </div>
+                <span class="item__price">120</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section section--dark why" id="why">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow"><span class="eyebrow__num">04</span> Why NOIRÉ</p>
+        <h2 class="title">Four things we refuse <em>to rush</em>.</h2>
+      </header>
+
+      <div class="why__grid">
+        <article class="why__card">
+          <span class="why__icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 27c6 0 9-4 9-9 0-6-4-10-9-14C11 8 7 12 7 18c0 5 3 9 9 9Z"/><path d="M16 27V13"/><path d="M16 18c2-1 3-3 3-5"/></svg>
+          </span>
+          <h3 class="why__title">Ingredients, daily</h3>
+          <p class="why__text">Produce arrives each morning from small farms in the Delta. Fish is chosen by hand, never by list. If it is not at its best, it does not reach the pass.</p>
+        </article>
+
+        <article class="why__card">
+          <span class="why__icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24c0-5 4-9 10-9s10 4 10 9"/><circle cx="16" cy="10" r="5"/><path d="M11 24v3M21 24v3"/></svg>
+          </span>
+          <h3 class="why__title">A kitchen with one voice</h3>
+          <p class="why__text">Twelve cooks, one pass, one standard. Every plate is checked before it leaves the kitchen, and nothing is sent that the chef would not serve at his own table.</p>
+        </article>
+
+        <article class="why__card">
+          <span class="why__icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11h18l-2 15H9L7 11Z"/><path d="M12 11V8a4 4 0 0 1 8 0v3"/></svg>
+          </span>
+          <h3 class="why__title">Service that anticipates</h3>
+          <p class="why__text">A glass refilled before you notice it empty. A chair pulled without being asked. Attentive, never present for its own sake.</p>
+        </article>
+
+        <article class="why__card">
+          <span class="why__icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26V14l10-7 10 7v12"/><path d="M13 26v-7h6v7"/><path d="M16 3v2"/></svg>
+          </span>
+          <h3 class="why__title">A room that stays quiet</h3>
+          <p class="why__text">Charcoal walls, ivory linen, a single golden line of light. Built for conversation, for anniversaries, for the kind of dinner that lasts three hours.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section gallery" id="gallery">
+    <div class="wrap">
+      <header class="section__head section__head--split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__num">05</span> Gallery</p>
+          <h2 class="title">The room, <em>after dark</em>.</h2>
+        </div>
+        <p class="section__intro">A few frames from a service: the pass, the cellar, the last plate of the night.</p>
+      </header>
+
+      <div class="gallery__grid" id="galleryGrid">
+        <button aria-label="Open image: The bar, lit from behind" class="shot shot--wide" type="button" data-full="assets/img/gallery-bar.webp" data-caption="The bar, lit from behind">
+          <img src="assets/img/gallery-bar.webp" alt="Bottles glowing on backlit shelves behind the bar" loading="lazy" decoding="async">
+          <span class="shot__hint" aria-hidden="true"></span>
+        </button>
+        <button aria-label="Open image: Smoked old fashioned" class="shot shot--tall" type="button" data-full="assets/img/gallery-cocktail.webp" data-caption="Smoked old fashioned">
+          <img src="assets/img/gallery-cocktail.webp" alt="A smoked old fashioned cocktail in a crystal glass" loading="lazy" decoding="async">
+          <span class="shot__hint" aria-hidden="true"></span>
+        </button>
+        <button aria-label="Open image: The cellar, poured" class="shot shot--tall" type="button" data-full="assets/img/gallery-wine.webp" data-caption="The cellar, poured">
+          <img src="assets/img/gallery-wine.webp" alt="Red wine poured into a crystal glass by candlelight" loading="lazy" decoding="async">
+          <span class="shot__hint" aria-hidden="true"></span>
+        </button>
+        <button aria-label="Open image: The terrace at dusk" class="shot shot--big" type="button" data-full="assets/img/gallery-terrace.webp" data-caption="The terrace at dusk">
+          <img src="assets/img/gallery-terrace.webp" alt="Candlelit tables on the terrace at dusk" loading="lazy" decoding="async">
+          <span class="shot__hint" aria-hidden="true"></span>
+        </button>
+        <button aria-label="Open image: Burrata and heirloom tomato" class="shot" type="button" data-full="assets/img/gallery-burrata.webp" data-caption="Burrata and heirloom tomato">
+          <img src="assets/img/gallery-burrata.webp" alt="Burrata with heirloom tomatoes and basil oil" loading="lazy" decoding="async">
+          <span class="shot__hint" aria-hidden="true"></span>
+        </button>
+        <button aria-label="Open image: One table, one lamp" class="shot" type="button" data-full="assets/img/gallery-lamp.webp" data-caption="One table, one lamp">
+          <img src="assets/img/gallery-lamp.webp" alt="A brass pendant lamp above a set table" loading="lazy" decoding="async">
+          <span class="shot__hint" aria-hidden="true"></span>
+        </button>
+        <button aria-label="Open image: Sourdough, cultured butter" class="shot" type="button" data-full="assets/img/gallery-bread.webp" data-caption="Sourdough, cultured butter">
+          <img src="assets/img/gallery-bread.webp" alt="Warm sourdough bread with cultured butter" loading="lazy" decoding="async">
+          <span class="shot__hint" aria-hidden="true"></span>
+        </button>
+        <button aria-label="Open image: Petit fours" class="shot" type="button" data-full="assets/img/gallery-petitfours.webp" data-caption="Petit fours">
+          <img src="assets/img/gallery-petitfours.webp" alt="A slate board of petit fours and chocolate bonbons" loading="lazy" decoding="async">
+          <span class="shot__hint" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section section--dark words" id="words">
+    <div class="wrap words__wrap">
+      <p class="eyebrow eyebrow--center"><span class="eyebrow__num">06</span> Guest Words</p>
+
+      <div class="quotes" id="quotes">
+        <blockquote class="quote is-active">
+          <p>&ldquo;The kind of dinner you talk about for a week, then quietly book again before you leave.&rdquo;</p>
+          <cite>Yasmine A. <span>Anniversary dinner</span></cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>&ldquo;Nine courses and not one of them hurried. The scallops alone were worth the evening.&rdquo;</p>
+          <cite>Omar H. <span>Table for two</span></cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>&ldquo;Understated in the best way. Nothing shouts, and everything lands.&rdquo;</p>
+          <cite>Laila M. <span>Private dining</span></cite>
+        </blockquote>
+      </div>
+
+      <div class="quotes__controls">
+        <button class="quotes__arrow" type="button" data-dir="-1" aria-label="Previous quote">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="quotes__dots" role="tablist" aria-label="Choose a quote">
+          <button class="quotes__dot is-active" type="button" role="tab" aria-selected="true" aria-label="Quote one"></button>
+          <button class="quotes__dot" type="button" role="tab" aria-selected="false" aria-label="Quote two"></button>
+          <button class="quotes__dot" type="button" role="tab" aria-selected="false" aria-label="Quote three"></button>
+        </div>
+        <button class="quotes__arrow" type="button" data-dir="1" aria-label="Next quote">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <p class="words__note">Illustrative guest feedback, shown for layout.</p>
+    </div>
+  </section>
+
+  <!-- RESERVATION -->
+  <section class="section reserve" id="reserve">
+    <div class="wrap reserve__grid">
+      <div class="reserve__aside">
+        <p class="eyebrow"><span class="eyebrow__num">07</span> Reservations</p>
+        <h2 class="title">Save a <em>table</em>.</h2>
+        <p class="lede">Dinner is served Tuesday to Sunday, one sitting a night. Tables are released thirty days ahead.</p>
+
+        <ul class="reserve__facts">
+          <li><span>Seatings</span> 18:00 &ndash; 23:30</li>
+          <li><span>Closed</span> Mondays</li>
+          <li><span>Parties</span> Two to eight guests</li>
+          <li><span>Larger groups</span> Please call us</li>
+        </ul>
+
+        <p class="reserve__note">
+          <svg class="reserve__note-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
+          For parties of seven or more, or for the private room, call <a href="tel:+20227350000">+20 2 2735 0000</a>.
+        </p>
+      </div>
+
+      <div class="reserve__card">
+        <form class="form" id="reserveForm" novalidate>
+          <div class="field">
+            <label class="field__label" for="name">Name</label>
+            <input class="field__input" id="name" name="name" type="text" autocomplete="name" placeholder="Your full name" aria-describedby="name-error">
+            <p class="field__error" id="name-error" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="phone">Phone</label>
+            <input class="field__input" id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+20 100 000 0000" aria-describedby="phone-error">
+            <p class="field__error" id="phone-error" role="alert"></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label class="field__label" for="date">Date</label>
+              <input class="field__input" id="date" name="date" type="date" aria-describedby="date-error">
+              <p class="field__error" id="date-error" role="alert"></p>
+            </div>
+            <div class="field">
+              <label class="field__label" for="time">Time</label>
+              <select class="field__input field__input--select" id="time" name="time" aria-describedby="time-error">
+                <option value="">Select</option>
+                <option>18:00</option>
+                <option>18:30</option>
+                <option>19:00</option>
+                <option>19:30</option>
+                <option>20:00</option>
+                <option>20:30</option>
+                <option>21:00</option>
+                <option>21:30</option>
+                <option>22:00</option>
+              </select>
+              <p class="field__error" id="time-error" role="alert"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="guests">Guests</label>
+            <select class="field__input field__input--select" id="guests" name="guests" aria-describedby="guests-error">
+              <option value="">Select</option>
+              <option>1 guest</option>
+              <option>2 guests</option>
+              <option>3 guests</option>
+              <option>4 guests</option>
+              <option>5 guests</option>
+              <option>6 guests</option>
+              <option>7 guests</option>
+              <option>8 guests</option>
+            </select>
+            <p class="field__error" id="guests-error" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="notes">Notes <span class="field__optional">optional</span></label>
+            <textarea class="field__input field__input--area" id="notes" name="notes" rows="3" placeholder="Allergies, celebrations, a favourite table"></textarea>
+          </div>
+
+          <button class="btn btn--solid form__submit" type="submit">Request a Table</button>
+
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="form-done" id="formDone" tabindex="-1" hidden>
+          <svg class="form-done__mark" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="24" cy="24" r="22"/><path d="M15 24.5l6.5 6.5L33 18"/></svg>
+          <h3 class="form-done__title">Your request is ready</h3>
+          <p class="form-done__text" id="formDoneText"></p>
+          <p class="form-done__note">This website does not send reservations to the restaurant yet. To confirm the table, call <a href="tel:+20227350000">+20 2 2735 0000</a> and quote the details above.</p>
+          <button class="btn btn--line" type="button" id="formReset">Edit the request</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--dark contact" id="contact">
+    <div class="wrap">
+      <header class="section__head section__head--split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__num">08</span> Location &amp; Contact</p>
+          <h2 class="title">Find us on the <em>corniche</em>.</h2>
+        </div>
+        <p class="section__intro">A quiet corner of Garden City, five minutes from the river. Valet parking after 18:00.</p>
+      </header>
+
+      <div class="contact__grid">
+        <div class="contact__card">
+          <h3 class="contact__label">Address</h3>
+          <p class="contact__value">24 Nile Corniche, Garden City<br>Cairo 11599, Egypt</p>
+
+          <h3 class="contact__label">Hours</h3>
+          <ul class="hours">
+            <li><span>Tuesday &ndash; Thursday</span><span>18:00 &ndash; 23:00</span></li>
+            <li><span>Friday &ndash; Saturday</span><span>18:00 &ndash; 23:30</span></li>
+            <li><span>Sunday</span><span>18:00 &ndash; 23:00</span></li>
+            <li class="hours__closed"><span>Monday</span><span>Closed</span></li>
+          </ul>
+
+          <h3 class="contact__label">Reach us</h3>
+          <p class="contact__value">
+            <a href="tel:+20227350000">+20 2 2735 0000</a><br>
+            <a href="mailto:reservations@noire.eg">reservations@noire.eg</a>
+          </p>
+
+          <h3 class="contact__label">Follow</h3>
+          <ul class="socials">
+            <li><a href="#" aria-label="NOIRÉ on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".8" fill="currentColor"/></svg></a></li>
+            <li><a href="#" aria-label="NOIRÉ on Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M14 8h2.5V5H14c-2 0-3.5 1.5-3.5 3.5V11H8v3h2.5v7h3v-7H16l.5-3h-3V8.8c0-.5.3-.8.5-.8Z"/></svg></a></li>
+            <li><a href="#" aria-label="NOIRÉ on TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M14 4v9.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 4c.6 2.2 2.2 3.6 4.5 3.8"/></svg></a></li>
+          </ul>
+        </div>
+
+        <div class="contact__map" aria-hidden="true">
+          <svg viewBox="0 0 600 460">
+            <rect width="600" height="460" fill="#121110"/>
+            <path d="M-20 300 C 120 250, 200 340, 330 300 S 520 200, 640 250" fill="none" stroke="#2a2723" stroke-width="1"/>
+            <path d="M-20 340 C 120 290, 210 380, 340 340 S 530 240, 640 290" fill="none" stroke="#2a2723" stroke-width="1"/>
+            <path d="M-20 380 C 130 330, 220 420, 350 380 S 540 280, 640 330" fill="none" stroke="#2a2723" stroke-width="1"/>
+            <path d="M120 -20 C 150 120, 90 260, 150 480" fill="none" stroke="#2a2723" stroke-width="1"/>
+            <path d="M300 -20 C 330 140, 280 280, 340 480" fill="none" stroke="#2a2723" stroke-width="1"/>
+            <path d="M470 -20 C 500 130, 450 290, 500 480" fill="none" stroke="#2a2723" stroke-width="1"/>
+            <path d="M-20 120 C 160 110, 380 150, 640 110" fill="none" stroke="#2a2723" stroke-width="1"/>
+            <path d="M-20 210 C 160 200, 380 240, 640 200" fill="none" stroke="#2a2723" stroke-width="1"/>
+            <path d="M380 -40 C 400 90, 520 140, 620 150 L 620 60 C 540 50, 470 10, 460 -40 Z" fill="#1b1a17"/>
+            <text x="500" y="300" fill="#5d564a" font-family="Jost, sans-serif" font-size="13" letter-spacing="4">NILE</text>
+            <circle cx="300" cy="232" r="26" fill="none" stroke="#c8a96a" stroke-width="1"/>
+            <circle cx="300" cy="232" r="4" fill="#c8a96a"/>
+            <path d="M300 206v-26" stroke="#c8a96a" stroke-width="1"/>
+            <text x="300" y="170" fill="#e8dfcd" font-family="Jost, sans-serif" font-size="13" letter-spacing="5" text-anchor="middle">NOIRÉ</text>
+            <text x="300" y="192" fill="#7d7568" font-family="Jost, sans-serif" font-size="10" letter-spacing="3" text-anchor="middle">GARDEN CITY</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <img src="assets/brand/monogram.svg" alt="" width="46" height="46">
+      <p class="footer__word">NOIRÉ</p>
+      <p class="footer__tag">Fine dining, kept quiet.</p>
+    </div>
+
+    <nav class="footer__col" aria-label="Explore">
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#signature">Signature dishes</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reserve">Reservations</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__col">
+      <h3>Hours</h3>
+      <ul class="footer__plain">
+        <li>Tuesday &ndash; Sunday</li>
+        <li>18:00 &ndash; 23:30</li>
+        <li>Closed Mondays</li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h3>Contact</h3>
+      <ul class="footer__plain">
+        <li>24 Nile Corniche, Garden City</li>
+        <li>Cairo 11599, Egypt</li>
+        <li><a href="tel:+20227350000">+20 2 2735 0000</a></li>
+        <li><a href="mailto:reservations@noire.eg">reservations@noire.eg</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap footer__bottom">
+    <p>&copy; <span id="year">2026</span> NOIRÉ. All rights reserved.</p>
+    <p class="footer__fine">NOIRÉ is a brand concept; the address, phone and email shown are placeholders.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery viewer" hidden>
+  <button class="lightbox__close" type="button" id="lbClose" aria-label="Close gallery">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <button class="lightbox__nav lightbox__nav--prev" type="button" id="lbPrev" aria-label="Previous image">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <figure class="lightbox__figure">
+    <img id="lbImage" src="" alt="">
+    <figcaption id="lbCaption"></figcaption>
+  </figure>
+  <button class="lightbox__nav lightbox__nav--next" type="button" id="lbNext" aria-label="Next image">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+</div>
+</body>
+</html>

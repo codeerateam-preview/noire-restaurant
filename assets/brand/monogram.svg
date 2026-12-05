@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="NOIRÉ monogram">
+  <title>NOIRÉ monogram</title>
+  <circle cx="60" cy="60" r="55" fill="none" stroke="#C8A96A" stroke-width="1.1" opacity=".9"/>
+  <path d="M60 18.5 64 25l-4 6.5L56 25Z" fill="#C8A96A" opacity=".9"/>
+  <g fill="none" stroke="#C8A96A" stroke-width="1.5" stroke-linecap="square">
+    <path d="M43 84V36"/>
+    <path d="M43 36 77 84"/>
+    <path d="M77 84V36"/>
+  </g>
+  <g fill="none" stroke="#C8A96A" stroke-width="1.5" stroke-linecap="square">
+    <path d="M38 36h10"/>
+    <path d="M38 84h10"/>
+    <path d="M72 36h10"/>
+    <path d="M72 84h10"/>
+  </g>
+</svg>
